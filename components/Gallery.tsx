@@ -158,7 +158,7 @@ function GalleryCard({ item, index }: { item: (typeof galleryItems)[0]; index: n
           </span>
         </div>
 
-        {/* Label + Arrow — center on hover */}
+        {/* Label — center on hover */}
         <AnimatePresence>
           {hovered && (
             <motion.div
@@ -166,13 +166,10 @@ function GalleryCard({ item, index }: { item: (typeof galleryItems)[0]; index: n
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 10 }}
               transition={{ duration: 0.25 }}
-              className="absolute inset-0 flex flex-col items-center justify-center"
+              className="absolute inset-0 flex flex-col items-center justify-center text-center px-4"
             >
-              <span className="font-serif text-ivory text-xl font-light mb-2">
+              <span className="font-serif text-ivory text-xl font-light">
                 {item.label}
-              </span>
-              <span className="font-sans text-gold text-xs tracking-widest uppercase flex items-center gap-2">
-                Explore <span className="text-base">→</span>
               </span>
             </motion.div>
           )}
