@@ -89,10 +89,10 @@ export default function Navbar() {
             <div className="flex items-center gap-4">
               <a
                 href="#menu"
-                id="nav-order-now"
+                id="nav-explore-menu"
                 className="hidden md:inline-flex btn-primary text-xs py-2.5 px-6"
               >
-                Order Now
+                Explore Menu
               </a>
 
               {/* Mobile hamburger */}
@@ -103,17 +103,20 @@ export default function Navbar() {
                 aria-label="Toggle menu"
                 aria-expanded={menuOpen}
               >
-                <motion.span
-                  animate={menuOpen ? { rotate: 45, y: 8 } : { rotate: 0, y: 0 }}
-                  className="block w-6 h-px bg-gold origin-center transition-colors"
+                <span
+                  className={`w-6 h-0.5 bg-ivory transition-all duration-300 ${
+                    menuOpen ? "rotate-45 translate-y-2 bg-gold" : ""
+                  }`}
                 />
-                <motion.span
-                  animate={menuOpen ? { opacity: 0 } : { opacity: 1 }}
-                  className="block w-6 h-px bg-gold"
+                <span
+                  className={`w-6 h-0.5 bg-ivory transition-all duration-300 ${
+                    menuOpen ? "opacity-0" : ""
+                  }`}
                 />
-                <motion.span
-                  animate={menuOpen ? { rotate: -45, y: -8 } : { rotate: 0, y: 0 }}
-                  className="block w-6 h-px bg-gold origin-center transition-colors"
+                <span
+                  className={`w-6 h-0.5 bg-ivory transition-all duration-300 ${
+                    menuOpen ? "-rotate-45 -translate-y-2 bg-gold" : ""
+                  }`}
                 />
               </button>
             </div>
@@ -171,7 +174,7 @@ export default function Navbar() {
                 onClick={() => setMenuOpen(false)}
                 className="btn-primary mt-4"
               >
-                Order Now
+                Explore Menu
               </motion.a>
 
               {/* Decorative bottom */}

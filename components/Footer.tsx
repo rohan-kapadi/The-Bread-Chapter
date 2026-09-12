@@ -129,7 +129,7 @@ export default function Footer() {
                 <div className="text-ivory/70 text-xs">Fri–Sat: 9am – 8pm</div>
               </div>
               <div>
-                <div className="text-gold/80 text-xs uppercase tracking-wider mb-1">☎ Contact & Orders</div>
+                <div className="text-gold/80 text-xs uppercase tracking-wider mb-1">☎ Contact & Inquiries</div>
                 <a href="tel:+918951059156" className="text-ivory/90 hover:text-gold transition-colors duration-300 block font-medium">
                   +91 89510 59156
                 </a>

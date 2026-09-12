@@ -139,17 +139,8 @@ export default function DigitalMenu() {
                     {item.description}
                   </p>
 
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between pt-2">
                     <PriceTag price={item.price} light />
-                    <button
-                      id={`menu-add-${item.id}`}
-                      className="inline-flex items-center gap-1.5 font-sans text-xs tracking-widest uppercase text-gold/70 hover:text-gold border border-gold/20 hover:border-gold/50 px-4 py-2 transition-all duration-300"
-                      aria-label={`Add ${item.name} to cart`}
-                      style={{ letterSpacing: "0.12em" }}
-                      onClick={() => trackEvent("add_to_cart_click", { itemId: item.id, itemName: item.name, section: "digital_menu" })}
-                    >
-                      + Add
-                    </button>
                   </div>
                 </div>
 

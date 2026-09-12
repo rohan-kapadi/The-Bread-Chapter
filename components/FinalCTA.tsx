@@ -101,8 +101,8 @@ export default function FinalCTA() {
           transition={{ duration: 0.6, delay: 0.55 }}
           className="flex flex-wrap items-center justify-center gap-5"
         >
-          <a href="#menu" id="final-cta-order" className="btn-primary">
-            Order Now
+          <a href="#menu" id="final-cta-menu" className="btn-primary">
+            Explore Menu
           </a>
           <a href="#visit" id="final-cta-visit" className="btn-ghost">
             Visit Us

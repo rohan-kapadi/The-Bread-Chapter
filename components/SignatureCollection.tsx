@@ -130,14 +130,6 @@ export default function SignatureCollection() {
 
                 <div className="flex items-center justify-between pt-3 border-t border-gold/15">
                   <PriceTag price={item.price} />
-                  <button
-                    id={`signature-add-${item.id}`}
-                    className="btn-secondary text-xs py-2 px-4"
-                    aria-label={`Add ${item.name} to cart`}
-                    onClick={() => trackEvent("add_to_cart_click", { itemId: item.id, itemName: item.name, section: "signature_collection" })}
-                  >
-                    + Add
-                  </button>
                 </div>
               </div>
             </motion.div>
