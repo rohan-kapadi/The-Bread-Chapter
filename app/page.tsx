@@ -7,8 +7,8 @@ import OurStory from "@/components/OurStory";
 import CoffeeJourney from "@/components/CoffeeJourney";
 import Gallery from "@/components/Gallery";
 import Reviews from "@/components/Reviews";
-import Events from "@/components/Events";
-import LoyaltyTeaser from "@/components/LoyaltyTeaser";
+// import Events from "@/components/Events";
+// import LoyaltyTeaser from "@/components/LoyaltyTeaser";
 import InstagramStrip from "@/components/InstagramStrip";
 import VisitUs from "@/components/VisitUs";
 import FinalCTA from "@/components/FinalCTA";
@@ -27,8 +27,9 @@ export default function Home() {
         <CoffeeJourney />
         <Gallery />
         <Reviews />
-        <Events />
-        <LoyaltyTeaser />
+        {/* Commented out for now — can be re-enabled later */}
+        {/* <Events /> */}
+        {/* <LoyaltyTeaser /> */}
         <InstagramStrip />
         <VisitUs />
         <FinalCTA />

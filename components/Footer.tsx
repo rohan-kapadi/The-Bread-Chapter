@@ -25,7 +25,7 @@ const navLinks = [
   { label: "Our Story", href: "#story" },
   { label: "Experience", href: "#experience" },
   { label: "Gallery", href: "#gallery" },
-  { label: "Events", href: "#events" },
+  // { label: "Events", href: "#events" },
   { label: "Visit Us", href: "#visit" },
 ];
 
