@@ -308,3 +308,16 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* LiveGrid · 2026-12-14 10:38 · move div "The Bread Chapter" by 0, -16 */
+div.font-serif.text-sm:nth-of-type(1) {
+  position: relative;
+  left: 0px;
+  top: -16px;
+}
+
+/* LiveGrid · 2026-12-14 18:10 · move div "The Bread Chapter" by 0, 16 */
+div.font-serif.text-sm:nth-of-type(1) {
+  left: 0px;
+  top: 0px;
+}
